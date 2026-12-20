@@ -1,0 +1,37 @@
+{
+  "name": "TorrentClaw",
+  "language": [
+    "hi",
+    "en"
+  ],
+  "domains": [
+    "torrentclaw.com"
+  ],
+  "base_url": "https://torrentclaw.com/api/stremio",
+  "search_url_format_episode": {
+    "string_format": "/stream/series/%s:%d:%d.json",
+    "replacement": [
+      "imdb_id",
+      "season_int",
+      "episode_int"
+    ]
+  },
+  "search_url_format_movie": {
+    "string_format": "/stream/movie/%s.json",
+    "replacement": [
+      "imdb_id"
+    ]
+  },
+  "api": {
+    "path_to_array": "streams",
+    "path_title_in_array": "behaviorHints{}filename",
+    "api_title_split": "",
+    "path_seeders": "0",
+    "path_size": "behaviorHints{}videoSize",
+    "path_quality": "behaviorHints{}filename",
+    "path_hash": "infoHash"
+  },
+  "force_validate_titles": true,
+  "is_torrent": true,
+  "is_direct": false
+}
