@@ -1,6 +1,9 @@
 {
     "1": [
         "https://raw.githubusercontent.com//lalitjoshi06/scrapers/main/en/watchserieshdtv.json",
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/direct_link/hdhub.json",
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/direct_linky/pencaimov.json",
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/direct_link/hypr.json",
         "https://raw.githubusercontent.com//lalitjoshi06/scrapers/main/en/iwaatch.json"
     ]
 }

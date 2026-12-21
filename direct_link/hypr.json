@@ -1,14 +1,14 @@
 {
-  "name": "PencariMovie",
+  "name": "Hyper_Direct-Link",
   "language": [
     "hi",
     "en"
   ],
   "domains": [
-    "stream1.pencarimovie.com",
-    "wild-pencarmov-5ec2.lalitjoshi06-9b1.workers.dev"
+    "hyper.stravo.site",
+    "aged-hypr-173b.lalitjoshi06-9b1.workers.dev"
   ],
-  "base_url": "https://wild-pencarmov-5ec2.lalitjoshi06-9b1.workers.dev",
+  "base_url": "https://aged-hypr-173b.lalitjoshi06-9b1.workers.dev",
   "search_url_format_episode": {
     "string_format": "/stream/series/%s:%d:%d.json",
     "replacement": [
@@ -31,10 +31,10 @@
   "drill_down_path_attr": "",
   "is_torrent": false,
   "is_direct": true,
-  "links_container_path": "section#items div.row",
-  "link_path": "a.play",
+  "links_container_path": "ul#list li.item",
+  "link_path": "a.link",
   "link_path_attr": "href",
-  "title_path": "span.t",
+  "title_path": "div.name",
   "title_path_attr": "",
   "details_path": "|title_path|",
   "details_path_attr": "",
@@ -42,9 +42,9 @@
   "magnet_path_attr": "",
   "seeders_path": "",
   "seeders_path_attr": "",
-  "filesize_path": "span.s",
+  "filesize_path": "div.meta span.bytes",
   "filesize_path_attr": "",
-  "quality_path": "span.q",
+  "quality_path": "div.meta span.res",
   "quality_path_attr": "",
   "info_path": "|title_path|",
   "info_path_attr": ""
