@@ -1,11 +1,11 @@
 {
-  "name": "Hyper_Direct-Link",
+  "name": "plavio_DL",
   "language": [
     "hi",
     "en"
   ],
   "domains": [
-    "hyper.stravo.site",
+    "hd.plavio.site",
     "aged-hypr-173b.lalitjoshi06-9b1.workers.dev"
   ],
   "base_url": "https://aged-hypr-173b.lalitjoshi06-9b1.workers.dev",
