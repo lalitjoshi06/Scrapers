@@ -1,31 +1,31 @@
 {
 	"1": [
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/animetosho.json",		
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/mediaf.json",		
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/animetosho.json",
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/mediaf.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/glodls.json",
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/bitlord.json",
-        "https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/stream.json",		
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/stream.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/tordb.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/anirena.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/torrentdownload.json",
-        "https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/commet.json",			
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/bitmag.json"		
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/commet.json",
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/bitmag.json",
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/torlock.json"
 	],
 	"2": [
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/torrentgalaxy.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/piratebay.json",
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/torrentclaw.json",		
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/torrentclaw.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/solid.json",
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/nyaa.json",		
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/csv.json",		
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/nyaa.json",
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/csv.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/yourbittorrent.json"
 	],
 	"3": [
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/meteor.json",
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/rarbg.json",		
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/rarbg.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/kenben.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/Bitsearch.json",
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/rutor.json",				
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/rutor.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/btcq.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/dmm.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/ext.json",
@@ -33,15 +33,13 @@
 	],
 	"4": [
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/torrentz2.json",
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/torlockseries.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/yts.json",
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/tt2nz.json",		
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/tt2nz.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/ox.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/tortio.json",
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/4movie.json",		
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/isohunt.json",		
-		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/torlockmovies.json"
-	],	
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/4movie.json",
+		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_Torrent/isohunt.json"
+	],
 	"5": [
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_DebridOnly/rlsbb.json",
 		"https://raw.githubusercontent.com/lalitjoshi06/Scrapers/main/en_DebridOnly/Uploadgig.json",
