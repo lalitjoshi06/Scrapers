@@ -1,59 +1,66 @@
 {
-  "name": "torlock",
+  "name": "kickass",
   "language": [
     "hi",
     "en"
   ],
   "domains": [
-    "torlock.com",
-    "torlock.cc"
+    "kickasstorrents.to",
+    "kickass.torrentbay.st",
+    "kickass.torrentsbay.org",
+    "kickasstorrents.ninjaproxy1.com",
+    "kickasstorrents.proxyninja.org",
+    "kat.root.yt",
+    "kickasstorrents.abcproxy.org",
+    "kickasstorrent.cr",
+    "katcr.to",
+    "www.kickasstorrents.do",
+    "kickasstorrents.unblockninja.com",
+    "kickasstorrents.proxyninja.net"
   ],
-  "base_url": "https://www.torlock.com/torznab/api",
+  "base_url": "https://kickasstorrents.to",
+  "search_url_format_episode": {
+    "string_format": "/usearch/%s+S%02dE%02d/?field=seeders&sorder=desc",
+    "replacement": [
+      "title_lower",
+      "season_int",
+      "episode_int"
+    ]
+  },
   "search_url_format_movie": {
-    "string_format": "/?t=movie-search&q=%s+%04d&cat=2000",
+    "string_format": "/usearch/%s+%04d/?field=seeders&sorder=desc",
     "replacement": [
       "title_lower",
       "year_int"
     ]
   },
-  "search_url_format_episode": {
-    "string_format": "/?t=tvsearch&q=%s+s%02de%02d&season=%d&ep=%d&cat=5000",
-    "replacement": [
-      "title_lower",
-      "season_int",
-      "episode_int",
-      "season_int",
-      "episode_int"
-    ]
-  },
   "search_url_format_season_pack": {
-    "string_format": "/?t=search&q=%s&cat=5000",
+    "string_format": "/usearch/%s/?field=seeders&sorder=desc",
     "replacement": [
       "title_lower"
     ]
   },
-  "force_validate_titles": true,
-  "more_pages_indicator": "",
-  "next_page_path": "",
-  "next_page_path_attr": "",
-  "links_on_first_page": true,
-  "drill_down_path": "",
-  "drill_down_path_attr": "",
+  "more_pages_indicator": "div.pages",
+  "next_page_path": "a.turnoverButton.active + a.turnoverButton",
+  "next_page_path_attr": "abs:href",
+  "links_on_first_page": false,
+  "drill_down_path": "tr.odd a.cellMainLink, tr.even a.cellMainLink",
+  "drill_down_path_attr": "abs:href",
+  "max_more_pages": 5,
   "is_torrent": true,
   "is_direct": false,
-  "links_container_path": "item",
+  "links_container_path": "div.downloadButtonGroup",
   "link_path": "",
   "link_path_attr": "",
-  "title_path": "title",
+  "title_path": "/h1.novertmarg",
   "title_path_attr": "",
   "details_path": "|title_path|",
   "details_path_attr": "",
-  "magnet_path": "enclosure",
-  "magnet_path_attr": "url",
-  "seeders_path": "[name=seeders]",
-  "seeders_path_attr": "value",
-  "filesize_path": "size",
-  "filesize_units": "",
+  "magnet_path": "a[href^=magnet]",
+  "magnet_path_attr": "href",
+  "seeders_path": "/div.seedBlock strong",
+  "seeders_path_attr": "",
+  "filesize_path": "/div.widgetSize strong",
   "filesize_path_attr": "",
   "quality_path": "|title_path|",
   "quality_path_attr": "",
