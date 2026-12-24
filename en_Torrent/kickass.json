@@ -5,18 +5,9 @@
     "en"
   ],
   "domains": [
-    "kickasstorrents.to",
-    "kickass.torrentbay.st",
-    "kickass.torrentsbay.org",
-    "kickasstorrents.ninjaproxy1.com",
-    "kickasstorrents.proxyninja.org",
-    "kat.root.yt",
-    "kickasstorrents.abcproxy.org",
+    "kickasstorrents.to",    
     "kickasstorrent.cr",
-    "katcr.to",
-    "www.kickasstorrents.do",
-    "kickasstorrents.unblockninja.com",
-    "kickasstorrents.proxyninja.net"
+    "katcr.to"   
   ],
   "base_url": "https://kickasstorrents.to",
   "search_url_format_episode": {
