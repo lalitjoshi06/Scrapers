@@ -30,7 +30,7 @@
     "path_hash": "infoHash",
     "path_seeders": "seeds",
     "path_size": "size",
-    "path_quality": "qualityScore"
+    "path_quality": "resolution"
   },
   "force_validate_titles": true,
   "is_torrent": true,
